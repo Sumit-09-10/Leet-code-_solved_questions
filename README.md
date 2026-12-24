@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0069-sqrtx) |
+| [0319-bulb-switcher](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 ## Prefix Sum
@@ -251,4 +252,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0572-subtree-of-another-tree) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
