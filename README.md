@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0069-sqrtx) |
 | [0319-bulb-switcher](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0672-bulb-switcher-ii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 ## Prefix Sum
 |  |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0672-bulb-switcher-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -222,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0226-invert-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0572-subtree-of-another-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0672-bulb-switcher-ii) |
 | [0814-binary-tree-pruning](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0814-binary-tree-pruning) |
 | [0965-univalued-binary-tree](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0965-univalued-binary-tree) |
 ## Breadth-First Search
@@ -230,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0226-invert-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0672-bulb-switcher-ii) |
 | [0965-univalued-binary-tree](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0965-univalued-binary-tree) |
 ## Binary Tree
 |  |
