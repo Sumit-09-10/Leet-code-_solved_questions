@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/2078-two-furthest-houses-with-different-colors) |
+| [3842-toggle-light-bulbs](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0560-subarray-sum-equals-k) |
 | [2262-total-appeal-of-a-string](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -114,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0169-majority-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -151,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [3842-toggle-light-bulbs](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3842-toggle-light-bulbs) |
 ## Recursion
 |  |
 | ------- |
