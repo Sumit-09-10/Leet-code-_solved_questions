@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0509-fibonacci-number) |
 | [0672-bulb-switcher-ii](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0672-bulb-switcher-ii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [3894-traffic-signal-color](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2262-total-appeal-of-a-string](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [3842-toggle-light-bulbs](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
