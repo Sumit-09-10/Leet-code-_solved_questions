@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0509-fibonacci-number) |
 | [0672-bulb-switcher-ii](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0672-bulb-switcher-ii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [2485-find-the-pivot-integer](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/2485-find-the-pivot-integer) |
 | [3894-traffic-signal-color](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/1732-find-the-highest-altitude) |
+| [2485-find-the-pivot-integer](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/2485-find-the-pivot-integer) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
