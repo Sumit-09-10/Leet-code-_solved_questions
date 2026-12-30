@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/1732-find-the-highest-altitude) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/2016-maximum-difference-between-increasing-elements) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [3842-toggle-light-bulbs](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0169-majority-element) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0560-subarray-sum-equals-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3842-toggle-light-bulbs) |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0169-majority-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Matrix
 |  |
@@ -143,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0344-reverse-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/3894-traffic-signal-color) |
