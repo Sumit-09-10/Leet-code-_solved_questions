@@ -275,4 +275,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/0319-bulb-switcher) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Sumit-09-10/Leet-code-_solved_questions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
